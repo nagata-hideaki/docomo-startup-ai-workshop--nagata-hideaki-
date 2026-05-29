@@ -1,0 +1,1 @@
+# docomo-startup-ai-workshop--nagata-hideaki-
